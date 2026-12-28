@@ -1,0 +1,13 @@
+{
+  "versao": "0.5.0",
+  "data": "28/12/2026",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.5.0.exe",
+  "sha256": "0300a68512d6bf3e52dac913842df79bc630ba1a9cbfa28bb1fd7eda81689195",
+  "notas": [
+    "Botão \"Desenhar no TQS\": grava o DWG da armadura da escada em U.",
+    "Tela de abertura.",
+    "O programa avisa quando há versão nova e se atualiza com um clique.",
+    "Ferros sem raio de dobra no 2D e sobrepostos, sem folga; o raio está em Exibir.",
+    "Numeração única dos ferros e quantidade da distribuição."
+  ]
+}
