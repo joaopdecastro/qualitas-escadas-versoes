@@ -1,20 +1,17 @@
 {
-  "versao": "0.6.0",
+  "versao": "0.6.1",
   "data": "28/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.0.exe",
-  "sha256": "6a058b346ee5604b0fba45000e15851d1838ccaeb567aa45aedb9253f6266250",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.1.exe",
+  "sha256": "bf675668b8f4515655311fe3f529aa2d806e5ff42df500f6293697c6cfdffcd9",
   "notas": [
-    "Cargas: escolha se cada uma atua no lance, no patamar ou em ambos. O corrimão começa só no lance.",
-    "Fundação corrida: medidas das duas abas, que somadas à espessura da escada dão a largura total.",
-    "Fundação corrida: solo e revestimento desenhados na saída, no 2D e no 3D.",
-    "Piso e altura do espelho calculados ao mudar a projeção, o desnível ou o número de espelhos.",
-    "Com os lances já fechados, mudar o pé-direito redistribui a altura entre os espelhos.",
-    "Todos os ferros começam em CA-50.",
-    "\"Aproximar do apoio\" desligado: as cotas continuam aparecendo, no desenho inteiro.",
-    "A animação do revestimento roda uma vez só.",
-    "Aba Apoios sem os campos de pé-direito, níveis e repetições.",
-    "Geometria sem textos de armadura, só o traçado.",
-    "Exportar memorial agora fica dentro de Ver memorial.",
-    "Ícone novo."
+    "Fundação corrida: o solo e o revestimento só aparecem enquanto você edita o campo de revestimento.",
+    "Revestimento em 0 cm: nada é desenhado nem animado; aparece só o espelho real.",
+    "Cotas \"concreto\" e \"pronto\" não se sobrepõem mais com a escada inteira na tela.",
+    "Raio de dobra (em Exibir) agora vale também no 3D, em um lance ou na escada inteira.",
+    "Cortes 2D com textura discreta de concreto.",
+    "Geometria sem reações de apoio: elas ficam em Carregamentos.",
+    "Lance com algo a corrigir ganha um sinal de alerta amarelo no lugar do ×; passe o mouse para ver o que é.",
+    "Dados da obra: saíram Local da obra e CREA; Responsável técnico virou Projetista Responsável.",
+    "Flecha com uma casa decimal quando fica muito perto do limite."
   ]
 }
