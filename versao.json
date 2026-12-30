@@ -1,15 +1,10 @@
 {
-  "versao": "0.6.4",
+  "versao": "0.6.5",
   "data": "30/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.4.exe",
-  "sha256": "f9fa13abfc9f27b03e62bf8549c33d7f38d4f42673009bc892bbdc3724282df8",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.5.exe",
+  "sha256": "0d40a4e2c825b436601b368d69c3adb0630b6e8c257a7135342c2426e6ede753",
   "notas": [
-    "Repetir, no editor de pavimento: a mesma escada em outra posição, igual ou invertida (01A e 01B (inv)), com as vigas, os pilares e as lajes em volta.",
-    "Forma das duas posições em um arquivo só, cada uma com planta e cortes próprios.",
-    "Armadura única para as posições, com as repetições multiplicadas. Se os apoios forem diferentes, o programa avisa e não desenha até serem igualados ou a posição virar outra escada.",
-    "Importar planta do TQS (beta): traz as duas escadas de uma vez, com um retângulo ou um para cada, e a distância entre elas vem da planta.",
-    "Na importação, a escada é posta na própria planta com o botão Inserir escada.",
-    "Escadas distantes no mesmo pavimento: o vão vazio aparece encurtado no editor, com a distância real escrita.",
-    "Botão \"+ Próx. pav.\" inteiro na Geometria."
+    "Armadura de duas ou mais posições que também se repete em outros pavimentos: o título traz as repetições por pavimento e as totais. A tabela de ferros do TQS usa só o total.",
+    "Memorial: o quadro Repetição passa a contar as posições da escada no pavimento. Antes contava só os pavimentos, e o total de ferros saía menor nesses casos."
   ]
 }
