@@ -1,20 +1,16 @@
 {
-  "versao": "0.6.2",
+  "versao": "0.6.3",
   "data": "30/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.2.exe",
-  "sha256": "1c5c0f668fb9de936b619792d82e00d8fb11d6768574011c276b1697fbad9ed4",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.3.exe",
+  "sha256": "682ef17ccdd2bd93f9319bf6266886140d398c9a7091ab386066868305160ed2",
   "notas": [
-    "Editor de pavimento: vigas, pilares (também em L), lajes e alvenaria em volta da escada, com cópia entre pavimentos.",
-    "Os apoios são sugeridos pelo pavimento; cada barra segue o apoio do seu trecho.",
-    "Desenho de forma no TQS: planta e um corte por lance.",
-    "Desenho de armadura no TQS para todos os tipos de escada, com estribos pela ferramenta do TQS.",
-    "Um desenho novo no TQS aproveita os ajustes feitos à mão no anterior.",
-    "Botão para marcar a escada como concluída e histórico dos desenhos gerados.",
-    "Desfazer e refazer (Ctrl+Z e Ctrl+Y) em todo o programa.",
-    "Escada inteira também no 2D, com botão Medir.",
-    "Botão Contexto no 3D: mostra vigas, pilares e lajes do pavimento.",
-    "Condições de apoio agora ficam em Cálculo e análise; a entrada da barra no pilar, em Detalhamento.",
-    "Revestimento da laje aparece pronto, sem animação.",
-    "Redução da resistência do concreto para fck acima de 40 MPa (NBR 6118:2023)."
+    "Importar planta do TQS (beta): no editor de pavimento, traz pilares, vigas e lajes do desenho da obra; você isola a área e diz o que é cada elemento. Ainda em teste: confira o que foi lido.",
+    "Níveis do projeto: os pavimentos da obra são lançados uma vez, e em cada escada é só escolher a saída e a chegada.",
+    "Escada de um pavimento repetido a ele mesmo (Tipo → Tipo), com as repetições contadas pelo programa e uma planta só no editor de pavimento.",
+    "Pé-direito, cotas e revestimento vêm da lista de níveis; se o pé-direito muda, a escada que fechava continua fechando.",
+    "Esquema vertical na Geometria: todas as escadas nos seus níveis; clique em uma para abrir. Pode ser recolhido.",
+    "Cubo de vistas no 3D: clique em uma face, aresta ou canto para ver a escada desse lado, ou arraste para girar.",
+    "Nas vistas de topo e de baixo, os planos dos níveis não cobrem mais a escada.",
+    "Vistas aproximadas: botão Visão geral para voltar à escada inteira."
   ]
 }
