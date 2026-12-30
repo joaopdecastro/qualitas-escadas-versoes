@@ -1,16 +1,15 @@
 {
-  "versao": "0.6.3",
+  "versao": "0.6.4",
   "data": "30/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.3.exe",
-  "sha256": "682ef17ccdd2bd93f9319bf6266886140d398c9a7091ab386066868305160ed2",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.4.exe",
+  "sha256": "f9fa13abfc9f27b03e62bf8549c33d7f38d4f42673009bc892bbdc3724282df8",
   "notas": [
-    "Importar planta do TQS (beta): no editor de pavimento, traz pilares, vigas e lajes do desenho da obra; você isola a área e diz o que é cada elemento. Ainda em teste: confira o que foi lido.",
-    "Níveis do projeto: os pavimentos da obra são lançados uma vez, e em cada escada é só escolher a saída e a chegada.",
-    "Escada de um pavimento repetido a ele mesmo (Tipo → Tipo), com as repetições contadas pelo programa e uma planta só no editor de pavimento.",
-    "Pé-direito, cotas e revestimento vêm da lista de níveis; se o pé-direito muda, a escada que fechava continua fechando.",
-    "Esquema vertical na Geometria: todas as escadas nos seus níveis; clique em uma para abrir. Pode ser recolhido.",
-    "Cubo de vistas no 3D: clique em uma face, aresta ou canto para ver a escada desse lado, ou arraste para girar.",
-    "Nas vistas de topo e de baixo, os planos dos níveis não cobrem mais a escada.",
-    "Vistas aproximadas: botão Visão geral para voltar à escada inteira."
+    "Repetir, no editor de pavimento: a mesma escada em outra posição, igual ou invertida (01A e 01B (inv)), com as vigas, os pilares e as lajes em volta.",
+    "Forma das duas posições em um arquivo só, cada uma com planta e cortes próprios.",
+    "Armadura única para as posições, com as repetições multiplicadas. Se os apoios forem diferentes, o programa avisa e não desenha até serem igualados ou a posição virar outra escada.",
+    "Importar planta do TQS (beta): traz as duas escadas de uma vez, com um retângulo ou um para cada, e a distância entre elas vem da planta.",
+    "Na importação, a escada é posta na própria planta com o botão Inserir escada.",
+    "Escadas distantes no mesmo pavimento: o vão vazio aparece encurtado no editor, com a distância real escrita.",
+    "Botão \"+ Próx. pav.\" inteiro na Geometria."
   ]
 }
