@@ -1,17 +1,20 @@
 {
-  "versao": "0.6.1",
-  "data": "28/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.1.exe",
-  "sha256": "bf675668b8f4515655311fe3f529aa2d806e5ff42df500f6293697c6cfdffcd9",
+  "versao": "0.6.2",
+  "data": "30/12/2026",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.2.exe",
+  "sha256": "1c5c0f668fb9de936b619792d82e00d8fb11d6768574011c276b1697fbad9ed4",
   "notas": [
-    "Fundação corrida: o solo e o revestimento só aparecem enquanto você edita o campo de revestimento.",
-    "Revestimento em 0 cm: nada é desenhado nem animado; aparece só o espelho real.",
-    "Cotas \"concreto\" e \"pronto\" não se sobrepõem mais com a escada inteira na tela.",
-    "Raio de dobra (em Exibir) agora vale também no 3D, em um lance ou na escada inteira.",
-    "Cortes 2D com textura discreta de concreto.",
-    "Geometria sem reações de apoio: elas ficam em Carregamentos.",
-    "Lance com algo a corrigir ganha um sinal de alerta amarelo no lugar do ×; passe o mouse para ver o que é.",
-    "Dados da obra: saíram Local da obra e CREA; Responsável técnico virou Projetista Responsável.",
-    "Flecha com uma casa decimal quando fica muito perto do limite."
+    "Editor de pavimento: vigas, pilares (também em L), lajes e alvenaria em volta da escada, com cópia entre pavimentos.",
+    "Os apoios são sugeridos pelo pavimento; cada barra segue o apoio do seu trecho.",
+    "Desenho de forma no TQS: planta e um corte por lance.",
+    "Desenho de armadura no TQS para todos os tipos de escada, com estribos pela ferramenta do TQS.",
+    "Um desenho novo no TQS aproveita os ajustes feitos à mão no anterior.",
+    "Botão para marcar a escada como concluída e histórico dos desenhos gerados.",
+    "Desfazer e refazer (Ctrl+Z e Ctrl+Y) em todo o programa.",
+    "Escada inteira também no 2D, com botão Medir.",
+    "Botão Contexto no 3D: mostra vigas, pilares e lajes do pavimento.",
+    "Condições de apoio agora ficam em Cálculo e análise; a entrada da barra no pilar, em Detalhamento.",
+    "Revestimento da laje aparece pronto, sem animação.",
+    "Redução da resistência do concreto para fck acima de 40 MPa (NBR 6118:2023)."
   ]
 }
