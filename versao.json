@@ -1,9 +1,18 @@
 {
-  "versao": "0.6.6",
+  "versao": "0.6.7",
   "data": "30/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.6.exe",
-  "sha256": "e70caeebb5c71698a40391623b05a9850c51d2d88a4ae67ddb2e6007624ad9ef",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.7.exe",
+  "sha256": "4ff637e40bb9cfa0424a85fe69b842f22636f1fc7f7cdcbc1a5161a19a1bfea8",
   "notas": [
-    "Desenhos do TQS: o \"º\" sai como \"o\" (1o Pavto, 2o ao 6o). A fonte do TQS não tem esse sinal e deixava o lugar em branco."
+    "Geometria em 2D: planta e as quatro vistas da escada, com cotas, contexto, revestimento e Medir.",
+    "Editor de pavimento: abre vazio e a escada é inserida na planta, girada com F4 e presa pelo ponto escolhido com F2. Esse ponto fica fixo quando as medidas mudam.",
+    "Escada copiada: cada uma guarda o seu ponto fixo, e o título segue o da original (ESCADA 01, ESCADA 02).",
+    "VE em qualquer pavimento, com cota do topo própria; Copiar leva as VEs. Apagar a escada mantém o contorno.",
+    "Snaps no Medir e no editor de pavimento: extremidade, ponto médio, interseção, centro, perpendicular e mais próximo (F3).",
+    "Importar planta do TQS (beta): traz só pilares, vigas e lajes, reconhece o que já está no pavimento, reabre a planta já importada e aproveita o retângulo. O retângulo não corta mais a leitura dos elementos.",
+    "Salvar grava direto no arquivo aberto (Ctrl+S); Salvar como fica na seta ao lado (Ctrl+Shift+S).",
+    "A roda do mouse não altera mais os campos.",
+    "3D: viga ou laje que cruza o pavimento termina perto da escada, só na vista.",
+    "Atualização: ao clicar, o programa confere de novo e baixa sempre a versão mais nova."
   ]
 }
