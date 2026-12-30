@@ -1,10 +1,9 @@
 {
-  "versao": "0.6.5",
+  "versao": "0.6.6",
   "data": "30/12/2026",
-  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.5.exe",
-  "sha256": "0d40a4e2c825b436601b368d69c3adb0630b6e8c257a7135342c2426e6ede753",
+  "instalador": "https://raw.githubusercontent.com/joaopdecastro/qualitas-escadas-versoes/main/QualitasEscadas-Instalador-0.6.6.exe",
+  "sha256": "e70caeebb5c71698a40391623b05a9850c51d2d88a4ae67ddb2e6007624ad9ef",
   "notas": [
-    "Armadura de duas ou mais posições que também se repete em outros pavimentos: o título traz as repetições por pavimento e as totais. A tabela de ferros do TQS usa só o total.",
-    "Memorial: o quadro Repetição passa a contar as posições da escada no pavimento. Antes contava só os pavimentos, e o total de ferros saía menor nesses casos."
+    "Desenhos do TQS: o \"º\" sai como \"o\" (1o Pavto, 2o ao 6o). A fonte do TQS não tem esse sinal e deixava o lugar em branco."
   ]
 }
